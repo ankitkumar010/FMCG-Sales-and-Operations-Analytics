@@ -103,7 +103,8 @@ Note: These checks were performed in Python before delivery. SQL Server import v
 ```text
 FMCG-ERP-Analytics/
 │
-├── Dataset/
+├──Data/
+    │── Raw
 │   ├── Customers.csv
 │   ├── SalesOrderLines.csv
 │   ├── DeliveryLines.csv
